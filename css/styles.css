@@ -1,0 +1,49 @@
+body {
+  margin: 0;
+  height: 100vh;
+  font-family: 'Poppins', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #a81f00, #daf0ec);
+  color: #fff;
+}
+
+/* Contenedor central */
+.container {
+  text-align: center;
+  background: rgba(255, 255, 255, 0.1);
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(10px);
+}
+
+/* Título */
+h1 {
+  margin-bottom: 10px;
+  font-size: 2rem;
+}
+
+/* Botones */
+.buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.boton {
+  text-decoration: none;
+  color: #fff;
+  background-color: #4f46e5;
+  padding: 12px 25px;
+  border-radius: 10px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.boton:hover {
+  background-color: #6366f1;
+  transform: scale(1.07);
+}
